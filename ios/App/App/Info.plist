@@ -37,6 +37,8 @@
 	<false/>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>Rep Star uses the camera only when you choose Take Photo to set your profile picture.</string>
 	<key>NSHealthShareUsageDescription</key>
 	<string>Rep Star shows your sleep, resting heart rate, steps and active calories on Home, and your runs, rides and other cardio on Progress, including what Garmin Connect or your watch saves to Health.</string>
 	<key>NSHealthUpdateUsageDescription</key>
